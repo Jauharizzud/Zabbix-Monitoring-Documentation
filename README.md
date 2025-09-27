@@ -15,6 +15,7 @@ The goal is to keep track of configuration progress, important files, and databa
 ---
 
 ## 🛠️ Tools Used
+- **Virtualization**: VMWare
 - **Operating System**: Debian 11  
 - **Monitoring Tool**: Zabbix 6.0 LTS  
 - **Database**: MariaDB/MySQL  
@@ -22,3 +23,7 @@ The goal is to keep track of configuration progress, important files, and databa
 
 ---
 
+## 🙌 Thanks & Regards  
+Made with patience, coffee, and lots of trial-and-error.  
+Warm regards,  
+**SolveNet**
